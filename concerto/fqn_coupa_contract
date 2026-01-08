@@ -1,0 +1,362 @@
+{
+    "fields": [
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/contractId",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "contractId : Coupa unique identifier",
+            "sops": [
+                "read",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "contractId"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/number",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.IntegerProperty",
+            "label": "number : Contract Number",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "number"
+                ],
+                "IconKey": [
+                    "Number"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/name",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "name : Contract Name",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "name"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/status",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.BooleanProperty",
+            "label": "status : Contract Status",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "status"
+                ],
+                "IconKey": [
+                    "Flag"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/description",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "description : Contract Description",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "description"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/supplier__supplierId",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.IntegerProperty",
+            "label": "supplier.supplierId : Coupa Internal ID",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "supplier__supplierId"
+                ],
+                "IconKey": [
+                    "Number"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/supplier__name",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "supplier.name : Supplier Name",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "supplier__name"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/custom_fields__maestro_workflow",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "custom-fields.maestro-workflow : maestro-workflow",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "custom_fields__maestro_workflow"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/custom_fields__docusign_envelope_id",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "custom-fields.docusign-envelope-id : docusign-envelope-id",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "custom_fields__docusign_envelope_id"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/contract_type__description",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.StringProperty",
+            "label": "contract-type.description : Description",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "contract_type__description"
+                ],
+                "IconKey": [
+                    "Text"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        },
+        {
+            "fqp": "com.docusign.connecteddata._WyJmYTJhZWQ4Yy1lYzFlLTQyM2ItODkyMi0wZDU4NmZiODkzZjMiLDAsIjU5MjEyMmJiLTFkZjMtNGZiZi1hNWM0LWNhZmQwNzkyMmMyYyIsIjI1ZTVjNzU2LTBhZTctNGMyNS1hNzFhLWQwZWYxNWY5MzM5MSIsMF0@1/Contract/contract_type__contractTypeId",
+            "unifiedModelCategory": "UNIFIEDMODELCATEGORY_CONNECTED",
+            "typeName": "concerto.metamodel@1.0.0.IntegerProperty",
+            "label": "contract-type.contractTypeId : Coupa unique identifier",
+            "sops": [
+                "read",
+                "create",
+                "update"
+            ],
+            "metadata": {
+                "Term_helpText": [
+                    ""
+                ],
+                "DefaultValue": [
+                    ""
+                ],
+                "OgName": [
+                    "contract_type__contractTypeId"
+                ],
+                "IconKey": [
+                    "Number"
+                ]
+            },
+            "pathSegments": [
+                {
+                    "key": "Contract",
+                    "label": "Contract"
+                }
+            ],
+            "isOptional": true,
+            "rootIdentifiedBy": "contractId"
+        }
+    ],
+    "invalidFqps": []
+}

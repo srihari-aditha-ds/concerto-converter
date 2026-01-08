@@ -1,0 +1,74 @@
+{
+  "$class": "concerto.metamodel@1.0.0.ConceptDeclaration",
+  "name": "RequisitionLine",
+  "isAbstract": false,
+  "properties": [
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "requisition_line_name",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Requisition Line Name" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "requisition_line_number",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Requisition Line Number" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "requisitionLineId",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Coupa Internal ID" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Readable" }]
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Term",
+      "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "RequisitionLine" }]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Crud",
+      "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+    }
+  ],
+  "identified": { "$class": "concerto.metamodel@1.0.0.IdentifiedBy", "name": "requisitionLineId" }
+}

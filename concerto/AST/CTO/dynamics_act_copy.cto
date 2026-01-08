@@ -1,0 +1,1535 @@
+namespace dynamics.opportunityproduct@1.0.0
+
+@Term("Account")
+@Crud("Createable,Readable,Updateable")
+concept account identified by accountid {
+  @Term("Category")
+  @Crud("Createable,Readable,Updateable")
+  o String accountcategorycode optional
+  @Term("Classification")
+  @Crud("Createable,Readable,Updateable")
+  o String accountclassificationcode optional
+  @Term("Account")
+  @Crud("Readable")
+  o String accountid
+  @Term("Account Number")
+  @Crud("Createable,Readable,Updateable")
+  o String accountnumber length=[,20] optional
+  @Term("Account Rating")
+  @Crud("Createable,Readable,Updateable")
+  o String accountratingcode optional
+  @Term("Address 1: ID")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_addressid optional
+  @Term("Address 1: Address Type")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_addresstypecode optional
+  @Term("Address 1: City")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_city length=[,80] optional
+  @Term("Address 1")
+  @Crud("Readable")
+  o String address1_composite length=[,1000] optional
+  @Term("Address 1: Country/Region")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_country length=[,80] optional
+  @Term("Address 1: County")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_county length=[,50] optional
+  @Term("Address 1: Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_fax length=[,50] optional
+  @Term("Address 1: Freight Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_freighttermscode optional
+  @Term("Address 1: Latitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address1_latitude optional
+  @Term("Address 1: Street 1")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line1 length=[,250] optional
+  @Term("Address 1: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line2 length=[,250] optional
+  @Term("Address 1: Street 3")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line3 length=[,250] optional
+  @Term("Address 1: Longitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address1_longitude optional
+  @Term("Address 1: Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_name length=[,200] optional
+  @Term("Address 1: ZIP/Postal Code")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_postalcode length=[,20] optional
+  @Term("Address 1: Post Office Box")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_postofficebox length=[,20] optional
+  @Term("Address 1: Primary Contact Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_primarycontactname length=[,100] optional
+  @Term("Address 1: Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_shippingmethodcode optional
+  @Term("Address 1: State/Province")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_stateorprovince length=[,50] optional
+  @Term("Address Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone1 optional
+  @Term("Address 1: Telephone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone2 optional
+  @Term("Address 1: Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone3 optional
+  @Term("Address 1: UPS Zone")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_upszone length=[,4] optional
+  @Term("Address 1: UTC Offset")
+  @Crud("Createable,Readable,Updateable")
+  o Integer address1_utcoffset range=[-1500,1500] optional
+  @Term("Address 2: ID")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_addressid optional
+  @Term("Address 2: Address Type")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_addresstypecode optional
+  @Term("Address 2: City")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_city length=[,80] optional
+  @Term("Address 2")
+  @Crud("Readable")
+  o String address2_composite length=[,1000] optional
+  @Term("Address 2: Country/Region")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_country length=[,80] optional
+  @Term("Address 2: County")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_county length=[,50] optional
+  @Term("Address 2: Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_fax length=[,50] optional
+  @Term("Address 2: Freight Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_freighttermscode optional
+  @Term("Address 2: Latitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address2_latitude optional
+  @Term("Address 2: Street 1")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line1 length=[,250] optional
+  @Term("Address 2: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line2 length=[,250] optional
+  @Term("Address 2: Street 3")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line3 length=[,250] optional
+  @Term("Address 2: Longitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address2_longitude optional
+  @Term("Address 2: Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_name length=[,200] optional
+  @Term("Address 2: ZIP/Postal Code")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_postalcode length=[,20] optional
+  @Term("Address 2: Post Office Box")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_postofficebox length=[,20] optional
+  @Term("Address 2: Primary Contact Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_primarycontactname length=[,100] optional
+  @Term("Address 2: Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_shippingmethodcode optional
+  @Term("Address 2: State/Province")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_stateorprovince length=[,50] optional
+  @Term("Address 2: Telephone 1")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone1 optional
+  @Term("Address 2: Telephone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone2 optional
+  @Term("Address 2: Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone3 optional
+  @Term("Address 2: UPS Zone")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_upszone length=[,4] optional
+  @Term("Address 2: UTC Offset")
+  @Crud("Createable,Readable,Updateable")
+  o Integer address2_utcoffset range=[-1500,1500] optional
+  @Term("Created By (IP Address)")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_createdbyipaddress length=[,100] optional
+  @Term("Created By (User Name)")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_createdbyusername length=[,100] optional
+  @Term("Modified By (IP Address)")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_modifiedbyipaddress length=[,100] optional
+  @Term("Modified By (User Name)")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_modifiedbyusername length=[,100] optional
+  @Term("Aging 30")
+  @Crud("Readable")
+  o Double aging30 optional
+  @Term("Aging 30 (Base)")
+  @Crud("Readable")
+  o Double aging30_base optional
+  @Term("Aging 60")
+  @Crud("Readable")
+  o Double aging60 optional
+  @Term("Aging 60 (Base)")
+  @Crud("Readable")
+  o Double aging60_base optional
+  @Term("Aging 90")
+  @Crud("Readable")
+  o Double aging90 optional
+  @Term("Aging 90 (Base)")
+  @Crud("Readable")
+  o Double aging90_base optional
+  @Term("Business Type")
+  @Crud("Createable,Readable,Updateable")
+  o String businesstypecode optional
+  @Term("Contact ")
+  @Crud("Createable,Readable,Updateable")
+  o String cr62d_contact length=[,100] optional
+  @Term("Start Date")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime cr62d_startdate optional
+  @Term("Created By")
+  @Crud("Readable")
+  o String createdbylookupfieldIdentifier optional
+  @Term("Created By (External Party)")
+  @Crud("Readable")
+  o String createdbyexternalpartylookupfieldIdentifier optional
+  @Term("Created On")
+  @Crud("Readable")
+  o DateTime createdon optional
+  @Term("Created By (Delegate)")
+  @Crud("Readable")
+  o String createdonbehalfbylookupfieldIdentifier optional
+  @Term("Credit Limit")
+  @Crud("Createable,Readable,Updateable")
+  o Double creditlimit optional
+  @Term("Credit Limit (Base)")
+  @Crud("Readable")
+  o Double creditlimit_base optional
+  @Term("Credit Hold")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean creditonhold optional
+  @Term("Customer Size")
+  @Crud("Createable,Readable,Updateable")
+  o String customersizecode optional
+  @Term("Relationship Type")
+  @Crud("Createable,Readable,Updateable")
+  o String customertypecode optional
+  @Term("Price List")
+  @Crud("Createable,Readable,Updateable")
+  o String defaultpricelevelidlookupfieldIdentifier optional
+  @Term("Description")
+  @Crud("Createable,Readable,Updateable")
+  o String description length=[,2000] optional
+  @Term("Do not allow Bulk Emails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotbulkemail optional
+  @Term("Do not allow Bulk Mails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotbulkpostalmail optional
+  @Term("Do not allow Emails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotemail optional
+  @Term("Do not allow Faxes")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotfax optional
+  @Term("Do not allow Phone Calls")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotphone optional
+  @Term("Do not allow Mails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotpostalmail optional
+  @Term("Send Marketing Materials")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotsendmm optional
+  @Term("Email")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress1 optional
+  @Term("Email Address 2")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress2 optional
+  @Term("Email Address 3")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress3 optional
+  @Term("entityimage_url")
+  @Crud("Readable")
+  o String entityimage_url length=[,200] optional
+  @Term("Entity Image Id")
+  @Crud("Readable")
+  o String entityimageid optional
+  @Term("Exchange Rate")
+  @Crud("Readable")
+  o Double exchangerate optional
+  @Term("Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String fax length=[,50] optional
+  @Term("Follow Email Activity")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean followemail optional
+  @Term("FTP Site")
+  @Crud("Createable,Readable,Updateable")
+  o String ftpsiteurl length=[,200] optional
+  @Term("Import Sequence Number")
+  @Crud("Createable,Readable")
+  o Integer importsequencenumber range=[-2147483648,2147483647] optional
+  @Term("Industry")
+  @Crud("Createable,Readable,Updateable")
+  o String industrycode optional
+  @Term("isprivate")
+  o Boolean isprivate optional
+  @Term("Last On Hold Time")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime lastonholdtime optional
+  @Term("Last Date Included in Campaign")
+  @Crud("Readable,Updateable")
+  o DateTime lastusedincampaign optional
+  @Term("Market Capitalization")
+  @Crud("Createable,Readable,Updateable")
+  o Double marketcap optional
+  @Term("Market Capitalization (Base)")
+  @Crud("Readable")
+  o Double marketcap_base optional
+  @Term("Marketing Only")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean marketingonly optional
+  @Term("Master ID")
+  @Crud("Readable")
+  o String masteridlookupfieldIdentifier optional
+  @Term("Merged")
+  @Crud("Readable")
+  o Boolean merged optional
+  @Term("Modified By")
+  @Crud("Readable")
+  o String modifiedbylookupfieldIdentifier optional
+  @Term("Modified By (External Party)")
+  @Crud("Readable")
+  o String modifiedbyexternalpartylookupfieldIdentifier optional
+  @Term("Modified On")
+  @Crud("Readable")
+  o DateTime modifiedon optional
+  @Term("Modified By (Delegate)")
+  @Crud("Readable")
+  o String modifiedonbehalfbylookupfieldIdentifier optional
+  @Term("Managing Partner")
+  @Crud("Createable,Readable,Updateable")
+  o String msa_managingpartneridlookupfieldIdentifier optional
+  @Term("KPI")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_accountkpiidlookupfieldIdentifier optional
+  @Term("GDPR Optout")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_gdproptout optional
+  @Term("Primary Time Zone")
+  @Crud("Createable,Readable,Updateable")
+  o Integer msdyn_primarytimezone range=[-1500,1500] optional
+  @Term("Sales Acceleration Insights ID")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_salesaccelerationinsightidlookupfieldIdentifier optional
+  @Term("Segment Id")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_segmentidlookupfieldIdentifier optional
+  @Term("Account Name")
+  @Crud("Createable,Readable,Updateable")
+  o String name length=[,160]
+  @Term("Number of Employees")
+  @Crud("Createable,Readable,Updateable")
+  o Integer numberofemployees optional
+  @Term("On Hold Time (Minutes)")
+  @Crud("Readable")
+  o Integer onholdtime range=[-2147483648,2147483647] optional
+  @Term("Open Deals")
+  @Crud("Readable")
+  o Integer opendeals range=[-2147483648,2147483647] optional
+  @Term("Open Deals (Last Updated On)")
+  @Crud("Readable")
+  o DateTime opendeals_date optional
+  @Term("Open Deals (State)")
+  @Crud("Readable")
+  o Integer opendeals_state range=[-2147483648,2147483647] optional
+  @Term("Open Revenue")
+  @Crud("Readable")
+  o Double openrevenue optional
+  @Term("Open Revenue (Base)")
+  @Crud("Readable")
+  o Double openrevenue_base optional
+  @Term("Open Revenue (Last Updated On)")
+  @Crud("Readable")
+  o DateTime openrevenue_date optional
+  @Term("Open Revenue (State)")
+  @Crud("Readable")
+  o Integer openrevenue_state range=[-2147483648,2147483647] optional
+  @Term("Originating Lead")
+  @Crud("Createable,Readable")
+  o String originatingleadidlookupfieldIdentifier optional
+  @Term("Record Created On")
+  @Crud("Createable,Readable")
+  o DateTime overriddencreatedon optional
+  @Term("Owner")
+  @Crud("Createable,Readable,Updateable")
+  o String owneridlookupfieldIdentifier optional
+  @Term("Ownership")
+  @Crud("Createable,Readable,Updateable")
+  o String ownershipcode optional
+  @Term("Owning Business Unit")
+  @Crud("Readable")
+  o String owningbusinessunitlookupfieldIdentifier optional
+  @Term("Owning Team")
+  @Crud("Readable")
+  o String owningteamlookupfieldIdentifier optional
+  @Term("Owning User")
+  @Crud("Readable")
+  o String owninguserlookupfieldIdentifier optional
+  @Term("Parent Account")
+  @Crud("Createable,Readable,Updateable")
+  o String parentaccountidlookupfieldIdentifier optional
+  @Term("Participates in Workflow")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean participatesinworkflow optional
+  @Term("Payment Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String paymenttermscode optional
+  @Term("Preferred Day")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredappointmentdaycode optional
+  @Term("Preferred Time")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredappointmenttimecode optional
+  @Term("Preferred Method of Contact")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredcontactmethodcode optional
+  @Term("Preferred Facility/Equipment")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredequipmentidlookupfieldIdentifier optional
+  @Term("Preferred Service")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredserviceidlookupfieldIdentifier optional
+  @Term("Preferred User")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredsystemuseridlookupfieldIdentifier optional
+  @Term("Primary Contact")
+  @Crud("Createable,Readable,Updateable")
+  o String primarycontactidlookupfieldIdentifier optional
+  @Term("Primary Satori ID")
+  @Crud("Createable,Readable,Updateable")
+  o String primarysatoriid length=[,200] optional
+  @Term("Primary Twitter ID")
+  @Crud("Createable,Readable,Updateable")
+  o String primarytwitterid length=[,128] optional
+  @Term("Process")
+  @Crud("Createable,Readable,Updateable")
+  o String processid optional
+  @Term("Annual Revenue")
+  @Crud("Createable,Readable,Updateable")
+  o Double revenue optional
+  @Term("Annual Revenue (Base)")
+  @Crud("Readable")
+  o Double revenue_base optional
+  @Term("Shares Outstanding")
+  @Crud("Createable,Readable,Updateable")
+  o Integer sharesoutstanding optional
+  @Term("Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String shippingmethodcode optional
+  @Term("SIC Code")
+  @Crud("Createable,Readable,Updateable")
+  o String sic length=[,20] optional
+  @Term("SLA")
+  @Crud("Createable,Readable,Updateable")
+  o String slaidlookupfieldIdentifier optional
+  @Term("Last SLA applied")
+  @Crud("Readable")
+  o String slainvokedidlookupfieldIdentifier optional
+  @Term("(Deprecated) Process Stage")
+  @Crud("Createable,Readable,Updateable")
+  o String stageid optional
+  @Term("Status")
+  @Crud("Readable,Updateable")
+  o Integer statecode optional
+  @Term("Status Reason")
+  @Crud("Createable,Readable,Updateable")
+  o Integer statuscode optional
+  @Term("Stock Exchange")
+  @Crud("Createable,Readable,Updateable")
+  o String stockexchange length=[,20] optional
+  @Term("TeamsFollowed")
+  @Crud("Createable,Readable,Updateable")
+  o Integer teamsfollowed range=[-2147483648,2147483647] optional
+  @Term("Main Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone1 optional
+  @Term("Other Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone2 optional
+  @Term("Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone3 optional
+  @Term("Territory Code")
+  @Crud("Createable,Readable,Updateable")
+  o String territorycode optional
+  @Term("Territory")
+  @Crud("Createable,Readable,Updateable")
+  o String territoryidlookupfieldIdentifier optional
+  @Term("Ticker Symbol")
+  @Crud("Createable,Readable,Updateable")
+  o String tickersymbol length=[,10] optional
+  @Term("Time Spent by me")
+  @Crud("Readable")
+  o String timespentbymeonemailandmeetings length=[,1250] optional
+  @Term("Time Zone Rule Version Number")
+  @Crud("Createable,Readable,Updateable")
+  o Integer timezoneruleversionnumber range=[-1,2147483647] optional
+  @Term("Currency")
+  @Crud("Createable,Readable,Updateable")
+  o String transactioncurrencyidlookupfieldIdentifier optional
+  @Term("(Deprecated) Traversed Path")
+  @Crud("Createable,Readable,Updateable")
+  o String traversedpath length=[,1250] optional
+  @Term("UTC Conversion Time Zone Code")
+  @Crud("Createable,Readable,Updateable")
+  o Integer utcconversiontimezonecode range=[-1,2147483647] optional
+  @Term("Website")
+  @Crud("Createable,Readable,Updateable")
+  o String websiteurl length=[,200] optional
+  @Term("Yomi Account Name")
+  @Crud("Createable,Readable,Updateable")
+  o String yominame length=[,160] optional
+  @Term("User(createdby)")
+  @Crud("Readable")
+  --> systemuser createdby optional
+  @Term("External Party(createdbyexternalparty)")
+  @Crud("Readable")
+  --> externalparty createdbyexternalparty optional
+  @Term("User(createdonbehalfby)")
+  @Crud("Readable")
+  --> systemuser createdonbehalfby optional
+  @Term("Price List(defaultpricelevelid)")
+  @Crud("Createable,Readable,Updateable")
+  --> pricelevel defaultpricelevelid optional
+  @Term("User(modifiedby)")
+  @Crud("Readable")
+  --> systemuser modifiedby optional
+  @Term("External Party(modifiedbyexternalparty)")
+  @Crud("Readable")
+  --> externalparty modifiedbyexternalparty optional
+  @Term("User(modifiedonbehalfby)")
+  @Crud("Readable")
+  --> systemuser modifiedonbehalfby optional
+  @Term("Account KPI Item(msdyn_accountkpiid)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_accountkpiitem msdyn_accountkpiid optional
+  @Term("Sales acceleration insights(msdyn_salesaccelerationinsightid)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_salesaccelerationinsight msdyn_salesaccelerationinsightid optional
+  @Term("Segment(msdyn_segmentid)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_segment msdyn_segmentid optional
+  @Term("Lead(originatingleadid)")
+  @Crud("Createable,Readable")
+  --> lead originatingleadid optional
+  @Term("Business Unit(owningbusinessunit)")
+  @Crud("Readable")
+  --> businessunit owningbusinessunit optional
+  @Term("Team(owningteam)")
+  @Crud("Readable")
+  --> team owningteam optional
+  @Term("User(owninguser)")
+  @Crud("Readable")
+  --> systemuser owninguser optional
+  @Term("Facility/Equipment(preferredequipmentid)")
+  @Crud("Createable,Readable,Updateable")
+  --> equipment preferredequipmentid optional
+  @Term("Service(preferredserviceid)")
+  @Crud("Createable,Readable,Updateable")
+  --> service preferredserviceid optional
+  @Term("User(preferredsystemuserid)")
+  @Crud("Createable,Readable,Updateable")
+  --> systemuser preferredsystemuserid optional
+  @Term("Contact(primarycontactid)")
+  @Crud("Createable,Readable,Updateable")
+  --> contact primarycontactid optional
+  @Term("SLA(slaid)")
+  @Crud("Createable,Readable,Updateable")
+  --> sla slaid optional
+  @Term("SLA(slainvokedid)")
+  @Crud("Readable")
+  --> sla slainvokedid optional
+  @Term("Territory(territoryid)")
+  @Crud("Createable,Readable,Updateable")
+  --> territory territoryid optional
+  @Term("Currency(transactioncurrencyid)")
+  @Crud("Createable,Readable,Updateable")
+  --> transactioncurrency transactioncurrencyid optional
+  @Term("Opportunity Relationship(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> customeropportunityrole[] account_customer_opportunity_roles optional
+  @Term("Opportunity(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> opportunity[] opportunity_customer_accounts optional
+  @Term("Order(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> salesorder[] order_customer_accounts optional
+  @Term("Quote(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> quote[] quote_customer_accounts optional
+  @Term("Opportunity(parentaccountid)")
+  @Crud("Createable,Readable,Updateable")
+  --> opportunity[] opportunity_parent_account optional
+  @Term("Contact(msa_managingpartnerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> contact[] msa_contact_managingpartner optional
+  @Term("Lead(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> lead[] lead_customer_accounts optional
+  @Term("Lead(parentaccountid)")
+  @Crud("Createable,Readable,Updateable")
+  --> lead[] lead_parent_account optional
+  @Term("Contact(parentcustomerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> contact[] contact_customer_accounts optional
+}
+
+@Term("Contact")
+@Crud("Createable,Readable,Updateable")
+concept contact identified by contactid {
+  @Term("Role")
+  @Crud("Createable,Readable,Updateable")
+  o String accountrolecode optional
+  @Term("Address 1: ID")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_addressid optional
+  @Term("Address 1: Address Type")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_addresstypecode optional
+  @Term("Address 1: City")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_city length=[,80] optional
+  @Term("Address 1")
+  @Crud("Readable")
+  o String address1_composite length=[,1000] optional
+  @Term("Address 1: Country/Region")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_country length=[,80] optional
+  @Term("Address 1: County")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_county length=[,50] optional
+  @Term("Address 1: Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_fax length=[,50] optional
+  @Term("Address 1: Freight Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_freighttermscode optional
+  @Term("Address 1: Latitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address1_latitude optional
+  @Term("Address 1: Street 1")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line1 length=[,250] optional
+  @Term("Address 1: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line2 length=[,250] optional
+  @Term("Address 1: Street 3")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_line3 length=[,250] optional
+  @Term("Address 1: Longitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address1_longitude optional
+  @Term("Address 1: Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_name length=[,200] optional
+  @Term("Address 1: ZIP/Postal Code")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_postalcode length=[,20] optional
+  @Term("Address 1: Post Office Box")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_postofficebox length=[,20] optional
+  @Term("Address 1: Primary Contact Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_primarycontactname length=[,100] optional
+  @Term("Address 1: Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_shippingmethodcode optional
+  @Term("Address 1: State/Province")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_stateorprovince length=[,50] optional
+  @Term("Address 1: Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone1 optional
+  @Term("Address 1: Telephone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone2 optional
+  @Term("Address 1: Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address1_telephone3 optional
+  @Term("Address 1: UPS Zone")
+  @Crud("Createable,Readable,Updateable")
+  o String address1_upszone length=[,4] optional
+  @Term("Address 1: UTC Offset")
+  @Crud("Createable,Readable,Updateable")
+  o Integer address1_utcoffset range=[-1500,1500] optional
+  @Term("Address 2: ID")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_addressid optional
+  @Term("Address 2: Address Type")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_addresstypecode optional
+  @Term("Address 2: City")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_city length=[,80] optional
+  @Term("Address 2")
+  @Crud("Readable")
+  o String address2_composite length=[,1000] optional
+  @Term("Address 2: Country/Region")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_country length=[,80] optional
+  @Term("Address 2: County")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_county length=[,50] optional
+  @Term("Address 2: Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_fax length=[,50] optional
+  @Term("Address 2: Freight Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_freighttermscode optional
+  @Term("Address 2: Latitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address2_latitude optional
+  @Term("Address 2: Street 1")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line1 length=[,250] optional
+  @Term("Address 2: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line2 length=[,250] optional
+  @Term("Address 2: Street 3")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_line3 length=[,250] optional
+  @Term("Address 2: Longitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address2_longitude optional
+  @Term("Address 2: Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_name length=[,100] optional
+  @Term("Address 2: ZIP/Postal Code")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_postalcode length=[,20] optional
+  @Term("Address 2: Post Office Box")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_postofficebox length=[,20] optional
+  @Term("Address 2: Primary Contact Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_primarycontactname length=[,100] optional
+  @Term("Address 2: Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_shippingmethodcode optional
+  @Term("Address 2: State/Province")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_stateorprovince length=[,50] optional
+  @Term("Address 2: Telephone 1")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone1 optional
+  @Term("Address 2: Telephone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone2 optional
+  @Term("Address 2: Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address2_telephone3 optional
+  @Term("Address 2: UPS Zone")
+  @Crud("Createable,Readable,Updateable")
+  o String address2_upszone length=[,4] optional
+  @Term("Address 2: UTC Offset")
+  @Crud("Createable,Readable,Updateable")
+  o Integer address2_utcoffset range=[-1500,1500] optional
+  @Term("Address 3: ID")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_addressid optional
+  @Term("Address 3: Address Type")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_addresstypecode optional
+  @Term("Address 3: City")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_city length=[,80] optional
+  @Term("Address 3")
+  @Crud("Readable")
+  o String address3_composite length=[,1000] optional
+  @Term("Address3: Country/Region")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_country length=[,80] optional
+  @Term("Address 3: County")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_county length=[,50] optional
+  @Term("Address 3: Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_fax length=[,50] optional
+  @Term("Address 3: Freight Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_freighttermscode optional
+  @Term("Address 3: Latitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address3_latitude optional
+  @Term("Address3: Street 1")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_line1 length=[,250] optional
+  @Term("Address3: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_line2 length=[,250] optional
+  @Term("Address3: Street 3")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_line3 length=[,250] optional
+  @Term("Address 3: Longitude")
+  @Crud("Createable,Readable,Updateable")
+  o Double address3_longitude optional
+  @Term("Address 3: Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_name length=[,200] optional
+  @Term("Address3: ZIP/Postal Code")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_postalcode length=[,20] optional
+  @Term("Address 3: Post Office Box")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_postofficebox length=[,20] optional
+  @Term("Address 3: Primary Contact Name")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_primarycontactname length=[,100] optional
+  @Term("Address 3: Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_shippingmethodcode optional
+  @Term("Address3: State/Province")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_stateorprovince length=[,50] optional
+  @Term("Address 3: Telephone1")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address3_telephone1 optional
+  @Term("Address 3: Telephone2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address3_telephone2 optional
+  @Term("Address 3: Telephone3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber address3_telephone3 optional
+  @Term("Address 3: UPS Zone")
+  @Crud("Createable,Readable,Updateable")
+  o String address3_upszone length=[,4] optional
+  @Term("Address 3: UTC Offset")
+  @Crud("Createable,Readable,Updateable")
+  o Integer address3_utcoffset range=[-1500,1500] optional
+  @Term("Confirm Remove Password")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_confirmremovepassword optional
+  @Term("Created By IP Address")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_createdbyipaddress length=[,100] optional
+  @Term("Created By Username")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_createdbyusername length=[,100] optional
+  @Term("Access Failed Count")
+  @Crud("Createable,Readable,Updateable")
+  o Integer adx_identity_accessfailedcount range=[-2147483648,2147483647] optional
+  @Term("Email Confirmed")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_emailaddress1confirmed optional
+  @Term("Last Successful Login")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime adx_identity_lastsuccessfullogin optional
+  @Term("Local Login Disabled")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_locallogindisabled optional
+  @Term("Lockout Enabled")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_lockoutenabled optional
+  @Term("Lockout End Date")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime adx_identity_lockoutenddate optional
+  @Term("Login Enabled")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_logonenabled optional
+  @Term("Mobile Phone Confirmed")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_mobilephoneconfirmed optional
+  @Term("New Password Input")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_identity_newpassword length=[,100] optional
+  @Term("Password Hash")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_identity_passwordhash length=[,128] optional
+  @Term("Security Stamp")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_identity_securitystamp length=[,100] optional
+  @Term("Two Factor Enabled")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_identity_twofactorenabled optional
+  @Term("User Name")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_identity_username length=[,100] optional
+  @Term("Modified By IP Address")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_modifiedbyipaddress length=[,100] optional
+  @Term("Modified By Username")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_modifiedbyusername length=[,100] optional
+  @Term("Organization Name")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_organizationname length=[,250] optional
+  @Term("Preferred LCID (Deprecated)")
+  @Crud("Createable,Readable,Updateable")
+  o Integer adx_preferredlcid range=[-2147483648,2147483647] optional
+  @Term("Profile Alert")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_profilealert optional
+  @Term("Profile Alert Date")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime adx_profilealertdate optional
+  @Term("Profile Alert Instructions")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_profilealertinstructions length=[,4096] optional
+  @Term("Profile Is Anonymous")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean adx_profileisanonymous optional
+  @Term("Profile Last Activity")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime adx_profilelastactivity optional
+  @Term("Profile Modified On")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime adx_profilemodifiedon optional
+  @Term("Public Profile Copy")
+  @Crud("Createable,Readable,Updateable")
+  o String adx_publicprofilecopy length=[,64000] optional
+  @Term("Time Zone")
+  @Crud("Createable,Readable,Updateable")
+  o Integer adx_timezone range=[-1500,1500] optional
+  @Term("Aging 30")
+  @Crud("Readable")
+  o Double aging30 optional
+  @Term("Aging 30 (Base)")
+  @Crud("Readable")
+  o Double aging30_base optional
+  @Term("Aging 60")
+  @Crud("Readable")
+  o Double aging60 optional
+  @Term("Aging 60 (Base)")
+  @Crud("Readable")
+  o Double aging60_base optional
+  @Term("Aging 90")
+  @Crud("Readable")
+  o Double aging90 optional
+  @Term("Aging 90 (Base)")
+  @Crud("Readable")
+  o Double aging90_base optional
+  @Term("Anniversary")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime anniversary optional
+  @Term("Annual Income")
+  @Crud("Createable,Readable,Updateable")
+  o Double annualincome optional
+  @Term("Annual Income (Base)")
+  @Crud("Readable")
+  o Double annualincome_base optional
+  @Term("Assistant")
+  @Crud("Createable,Readable,Updateable")
+  o String assistantname length=[,100] optional
+  @Term("Assistant Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber assistantphone optional
+  @Term("Birthday")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime birthdate optional
+  @Term("Business Phone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber business2 optional
+  @Term("Business Card")
+  @Crud("Createable,Readable,Updateable")
+  o String businesscard length=[,1073741823] optional
+  @Term("BusinessCardAttributes")
+  @Crud("Createable,Readable,Updateable")
+  o String businesscardattributes length=[,4000] optional
+  @Term("Callback Number")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber callback optional
+  @Term("Children's Names")
+  @Crud("Createable,Readable,Updateable")
+  o String childrensnames length=[,255] optional
+  @Term("Company Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber company optional
+  @Term("Contact")
+  @Crud("Readable")
+  o String contactid
+  @Term("Created By")
+  @Crud("Readable")
+  o String createdbylookupfieldIdentifier optional
+  @Term("Created By (External Party)")
+  @Crud("Readable")
+  o String createdbyexternalpartylookupfieldIdentifier optional
+  @Term("Created On")
+  @Crud("Readable")
+  o DateTime createdon optional
+  @Term("Created By (Delegate)")
+  @Crud("Readable")
+  o String createdonbehalfbylookupfieldIdentifier optional
+  @Term("Credit Limit")
+  @Crud("Createable,Readable,Updateable")
+  o Double creditlimit optional
+  @Term("Credit Limit (Base)")
+  @Crud("Readable")
+  o Double creditlimit_base optional
+  @Term("Credit Hold")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean creditonhold optional
+  @Term("Customer Size")
+  @Crud("Createable,Readable,Updateable")
+  o String customersizecode optional
+  @Term("Relationship Type")
+  @Crud("Createable,Readable,Updateable")
+  o String customertypecode optional
+  @Term("Price List")
+  @Crud("Createable,Readable,Updateable")
+  o String defaultpricelevelidlookupfieldIdentifier optional
+  @Term("Department")
+  @Crud("Createable,Readable,Updateable")
+  o String department length=[,100] optional
+  @Term("Description")
+  @Crud("Createable,Readable,Updateable")
+  o String description length=[,2000] optional
+  @Term("Do not allow Bulk Emails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotbulkemail optional
+  @Term("Do not allow Bulk Mails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotbulkpostalmail optional
+  @Term("Do not allow Emails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotemail optional
+  @Term("Do not allow Faxes")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotfax optional
+  @Term("Do not allow Phone Calls")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotphone optional
+  @Term("Do not allow Mails")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotpostalmail optional
+  @Term("Send Marketing Materials")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean donotsendmm optional
+  @Term("Education")
+  @Crud("Createable,Readable,Updateable")
+  o String educationcode optional
+  @Term("Email")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress1 optional
+  @Term("Email Address 2")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress2 optional
+  @Term("Email Address 3")
+  @Crud("Createable,Readable,Updateable")
+  o EmailAddress emailaddress3 optional
+  @Term("Employee")
+  @Crud("Createable,Readable,Updateable")
+  o String employeeid length=[,50] optional
+  @Term("entityimage_url")
+  @Crud("Readable")
+  o String entityimage_url length=[,200] optional
+  @Term("Entity Image Id")
+  @Crud("Readable")
+  o String entityimageid optional
+  @Term("Exchange Rate")
+  @Crud("Readable")
+  o Double exchangerate optional
+  @Term("External User Identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String externaluseridentifier length=[,50] optional
+  @Term("Marital Status")
+  @Crud("Createable,Readable,Updateable")
+  o String familystatuscode optional
+  @Term("Fax")
+  @Crud("Createable,Readable,Updateable")
+  o String fax length=[,50] optional
+  @Term("First Name")
+  @Crud("Createable,Readable,Updateable")
+  o String firstname length=[,50] optional
+  @Term("Follow Email Activity")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean followemail optional
+  @Term("FTP Site")
+  @Crud("Createable,Readable,Updateable")
+  o String ftpsiteurl length=[,200] optional
+  @Term("Full Name")
+  @Crud("Readable")
+  o String fullname length=[,160]
+  @Term("Gender")
+  @Crud("Createable,Readable,Updateable")
+  o String gendercode optional
+  @Term("Government")
+  @Crud("Createable,Readable,Updateable")
+  o String governmentid length=[,50] optional
+  @Term("Has Children")
+  @Crud("Createable,Readable,Updateable")
+  o String haschildrencode optional
+  @Term("Home Phone 2")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber home2 optional
+  @Term("Import Sequence Number")
+  @Crud("Createable,Readable")
+  o Integer importsequencenumber range=[-2147483648,2147483647] optional
+  @Term("Auto-created")
+  o Boolean isautocreate optional
+  @Term("Back Office Customer")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean isbackofficecustomer optional
+  @Term("isprivate")
+  o Boolean isprivate optional
+  @Term("Job Title")
+  @Crud("Createable,Readable,Updateable")
+  o String jobtitle length=[,100] optional
+  @Term("Last Name")
+  @Crud("Createable,Readable,Updateable")
+  o String lastname length=[,50] optional
+  @Term("Last On Hold Time")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime lastonholdtime optional
+  @Term("Last Date Included in Campaign")
+  @Crud("Readable,Updateable")
+  o DateTime lastusedincampaign optional
+  @Term("Lead Source")
+  @Crud("Createable,Readable,Updateable")
+  o String leadsourcecode optional
+  @Term("Manager")
+  @Crud("Createable,Readable,Updateable")
+  o String managername length=[,100] optional
+  @Term("Manager Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber managerphone optional
+  @Term("Marketing Only")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean marketingonly optional
+  @Term("Master ID")
+  @Crud("Readable")
+  o String masteridlookupfieldIdentifier optional
+  @Term("Merged")
+  @Crud("Readable")
+  o Boolean merged optional
+  @Term("Middle Name")
+  @Crud("Createable,Readable,Updateable")
+  o String middlename length=[,50] optional
+  @Term("Mobile Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber mobilephone optional
+  @Term("Modified By")
+  @Crud("Readable")
+  o String modifiedbylookupfieldIdentifier optional
+  @Term("Modified By (External Party)")
+  @Crud("Readable")
+  o String modifiedbyexternalpartylookupfieldIdentifier optional
+  @Term("Modified On")
+  @Crud("Readable")
+  o DateTime modifiedon optional
+  @Term("Modified By (Delegate)")
+  @Crud("Readable")
+  o String modifiedonbehalfbylookupfieldIdentifier optional
+  @Term("Managing Partner")
+  @Crud("Createable,Readable,Updateable")
+  o String msa_managingpartneridlookupfieldIdentifier optional
+  @Term("Bank Appointment")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_bankappointmentlookupfieldIdentifier optional
+  @Term("KPI")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_contactkpiidlookupfieldIdentifier optional
+  @Term("Contact Type")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_contacttype optional
+  @Term("Decision influence labels")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_decisioninfluencetag optional
+  @Term("Designation")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_designation optional
+  @Term("Disable Web Tracking")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_disablewebtracking optional
+  @Term("GDPR Optout")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_gdproptout optional
+  @Term("Is Assistant")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_isassistantinorgchart optional
+  @Term("Is Minor")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_isminor optional
+  @Term("Is Minor with Parental Consent")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdyn_isminorwithparentalconsent optional
+  @Term("Not at Company Flag")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_orgchangestatus optional
+  @Term("Phone Type")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_phonetype optional
+  @Term("Portal Terms Agreement Date")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime msdyn_portaltermsagreementdate optional
+  @Term("Primary Time Zone")
+  @Crud("Createable,Readable,Updateable")
+  o Integer msdyn_primarytimezone range=[-1500,1500] optional
+  @Term("Segment Id")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_segmentidlookupfieldIdentifier optional
+  @Term("Specialties")
+  @Crud("Createable,Readable,Updateable")
+  o String msdyn_specialtieslookupfieldIdentifier optional
+  @Term("Address 1: Street 2")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_address1street2 length=[,100] optional
+  @Term("AddressUsed")
+  @Crud("Readable")
+  o String msdynce_addressused length=[,4000] optional
+  @Term("Background check")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_backgroundcheck optional
+  @Term("Bank Branch")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_bankbranchlookupfieldIdentifier optional
+  @Term("Bank Branch Code")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_bankbranchcodelookupfieldIdentifier optional
+  @Term("msdynce_choosefile_url")
+  @Crud("Readable")
+  o String msdynce_choosefile_url length=[,200] optional
+  @Term("msdynce_choosefileid")
+  @Crud("Readable")
+  o String msdynce_choosefileid optional
+  @Term("Completion Percentage")
+  @Crud("Createable,Readable,Updateable")
+  o Integer msdynce_completionpercentage range=[-2147483648,2147483647] optional
+  @Term("First name")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_emergencyfirstname length=[,100] optional
+  @Term("Last name")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_emergencylastname length=[,100] optional
+  @Term("entityimage_file_name")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_entityimage_file_name length=[,100] optional
+  @Term("entityimage_file_type")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_entityimage_file_type length=[,100] optional
+  @Term("Expected Completion Date")
+  @Crud("Createable,Readable,Updateable")
+  o DateTime msdynce_expectedcompletiondate optional
+  @Term("Expected Completion Date Value")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_expectedcompletiondatevalue length=[,100] optional
+  @Term("Hiring manager")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_hiringmanagerlookupfieldIdentifier optional
+  @Term("msdynce_image_url")
+  @Crud("Readable")
+  o String msdynce_image_url length=[,200] optional
+  @Term("msdynce_imageid")
+  @Crud("Readable")
+  o String msdynce_imageid optional
+  @Term("Multi Document/File Upload")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_multidocumentfileupload length=[,100] optional
+  @Term("Multi Document/File Upload")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_multidocumentfileupload_1 length=[,100] optional
+  @Term("Multi Document/File Upload")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_multidocumentfileupload_2 length=[,100] optional
+  @Term("Photo")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_photo length=[,100] optional
+  @Term("Policy 1")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_policy1 optional
+  @Term("Policy 2")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_policy2 optional
+  @Term("Preferences Notification")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_preferencesnotification optional
+  @Term("Preferred name")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_preferredname length=[,100] optional
+  @Term("Previous legal name")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_previouslegalname length=[,100] optional
+  @Term("Relation")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_relation length=[,100] optional
+  @Term("Safety Guidelines")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_safetyguidelines optional
+  @Term("Schedule drug test")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_scheduledrugtest optional
+  @Term("Schedule physical ability test")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_schedulephysicalabilitytest optional
+  @Term("Selected Specialties")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_selectedspecialties length=[,100] optional
+  @Term("Sign Agreements")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_signagreements optional
+  @Term("Specialties Category")
+  @Crud("Createable,Readable,Updateable")
+  o String msdynce_specialtiescategory optional
+  @Term("Work Authorization")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean msdynce_workauthorization optional
+  @Term("Preferred Language")
+  @Crud("Createable,Readable,Updateable")
+  o String mspp_userpreferredlcid optional
+  @Term("Nickname")
+  @Crud("Createable,Readable,Updateable")
+  o String nickname length=[,100] optional
+  @Term("No. of Children")
+  @Crud("Createable,Readable,Updateable")
+  o Integer numberofchildren optional
+  @Term("On Hold Time (Minutes)")
+  @Crud("Readable")
+  o Integer onholdtime range=[-2147483648,2147483647] optional
+  @Term("Originating Lead")
+  @Crud("Createable,Readable")
+  o String originatingleadidlookupfieldIdentifier optional
+  @Term("Record Created On")
+  @Crud("Createable,Readable")
+  o DateTime overriddencreatedon optional
+  @Term("Owner")
+  @Crud("Createable,Readable,Updateable")
+  o String owneridlookupfieldIdentifier optional
+  @Term("Owning Business Unit")
+  @Crud("Readable")
+  o String owningbusinessunitlookupfieldIdentifier optional
+  @Term("Owning Team")
+  @Crud("Readable")
+  o String owningteamlookupfieldIdentifier optional
+  @Term("Owning User")
+  @Crud("Readable")
+  o String owninguserlookupfieldIdentifier optional
+  @Term("Pager")
+  @Crud("Createable,Readable,Updateable")
+  o String pager length=[,50] optional
+  @Term("parent_contactid")
+  @Crud("Createable,Readable,Updateable")
+  o String parent_contactidlookupfieldIdentifier optional
+  @Term("Parent Contact")
+  @Crud("Readable")
+  o String parentcontactidlookupfieldIdentifier optional
+  @Term("Company Name")
+  @Crud("Createable,Readable,Updateable")
+  o String parentcustomeridlookupfieldIdentifier optional
+  @Term("Participates in Workflow")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean participatesinworkflow optional
+  @Term("Payment Terms")
+  @Crud("Createable,Readable,Updateable")
+  o String paymenttermscode optional
+  @Term("Preferred Day")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredappointmentdaycode optional
+  @Term("Preferred Time")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredappointmenttimecode optional
+  @Term("Preferred Method of Contact")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredcontactmethodcode optional
+  @Term("Preferred Facility/Equipment")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredequipmentidlookupfieldIdentifier optional
+  @Term("Preferred Service")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredserviceidlookupfieldIdentifier optional
+  @Term("Preferred User")
+  @Crud("Createable,Readable,Updateable")
+  o String preferredsystemuseridlookupfieldIdentifier optional
+  @Term("Process")
+  @Crud("Createable,Readable,Updateable")
+  o String processid optional
+  @Term("Salutation")
+  @Crud("Createable,Readable,Updateable")
+  o String salutation length=[,100] optional
+  @Term("Shipping Method")
+  @Crud("Createable,Readable,Updateable")
+  o String shippingmethodcode optional
+  @Term("SLA")
+  @Crud("Createable,Readable,Updateable")
+  o String slaidlookupfieldIdentifier optional
+  @Term("Last SLA applied")
+  @Crud("Readable")
+  o String slainvokedidlookupfieldIdentifier optional
+  @Term("Spouse/Partner Name")
+  @Crud("Createable,Readable,Updateable")
+  o String spousesname length=[,100] optional
+  @Term("(Deprecated) Process Stage")
+  @Crud("Createable,Readable,Updateable")
+  o String stageid optional
+  @Term("Status")
+  @Crud("Readable,Updateable")
+  o Integer statecode optional
+  @Term("Status Reason")
+  @Crud("Createable,Readable,Updateable")
+  o Integer statuscode optional
+  @Term("Subscription")
+  @Crud("Createable")
+  o String subscriptionid optional
+  @Term("Suffix")
+  @Crud("Createable,Readable,Updateable")
+  o String suffix length=[,10] optional
+  @Term("TeamsFollowed")
+  @Crud("Createable,Readable,Updateable")
+  o Integer teamsfollowed range=[-2147483648,2147483647] optional
+  @Term("Business Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone1 optional
+  @Term("Home Phone")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone2 optional
+  @Term("Telephone 3")
+  @Crud("Createable,Readable,Updateable")
+  o PhoneNumber telephone3 optional
+  @Term("Territory")
+  @Crud("Createable,Readable,Updateable")
+  o String territorycode optional
+  @Term("Time Spent by me")
+  @Crud("Readable")
+  o String timespentbymeonemailandmeetings length=[,1250] optional
+  @Term("Time Zone Rule Version Number")
+  @Crud("Createable,Readable,Updateable")
+  o Integer timezoneruleversionnumber range=[-1,2147483647] optional
+  @Term("Currency")
+  @Crud("Createable,Readable,Updateable")
+  o String transactioncurrencyidlookupfieldIdentifier optional
+  @Term("(Deprecated) Traversed Path")
+  @Crud("Createable,Readable,Updateable")
+  o String traversedpath length=[,1250] optional
+  @Term("UTC Conversion Time Zone Code")
+  @Crud("Createable,Readable,Updateable")
+  o Integer utcconversiontimezonecode range=[-1,2147483647] optional
+  @Term("Website")
+  @Crud("Createable,Readable,Updateable")
+  o String websiteurl length=[,200] optional
+  @Term("Yomi First Name")
+  @Crud("Createable,Readable,Updateable")
+  o String yomifirstname length=[,150] optional
+  @Term("Yomi Full Name")
+  @Crud("Readable")
+  o String yomifullname length=[,450] optional
+  @Term("Yomi Last Name")
+  @Crud("Createable,Readable,Updateable")
+  o String yomilastname length=[,150] optional
+  @Term("Yomi Middle Name")
+  @Crud("Createable,Readable,Updateable")
+  o String yomimiddlename length=[,150] optional
+  @Term("User(createdby)")
+  @Crud("Readable")
+  --> systemuser createdby optional
+  @Term("External Party(createdbyexternalparty)")
+  @Crud("Readable")
+  --> externalparty createdbyexternalparty optional
+  @Term("User(createdonbehalfby)")
+  @Crud("Readable")
+  --> systemuser createdonbehalfby optional
+  @Term("Price List(defaultpricelevelid)")
+  @Crud("Createable,Readable,Updateable")
+  --> pricelevel defaultpricelevelid optional
+  @Term("User(modifiedby)")
+  @Crud("Readable")
+  --> systemuser modifiedby optional
+  @Term("External Party(modifiedbyexternalparty)")
+  @Crud("Readable")
+  --> externalparty modifiedbyexternalparty optional
+  @Term("User(modifiedonbehalfby)")
+  @Crud("Readable")
+  --> systemuser modifiedonbehalfby optional
+  @Term("Account(msa_managingpartnerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> account msa_managingpartnerid optional
+  @Term("Appointment(msdyn_bankappointment)")
+  @Crud("Createable,Readable,Updateable")
+  --> appointment msdyn_bankappointment optional
+  @Term("Contact KPI Item(msdyn_contactkpiid)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_contactkpiitem msdyn_contactkpiid optional
+  @Term("Segment(msdyn_segmentid)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_segment msdyn_segmentid optional
+  @Term("Service(msdyn_specialties)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_service msdyn_specialties optional
+  @Term("Bank_Location(msdynce_bankbranch)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdynce_bank_location msdynce_bankbranch optional
+  @Term("Location(msdynce_bankbranchcode)")
+  @Crud("Createable,Readable,Updateable")
+  --> msdyn_location msdynce_bankbranchcode optional
+  @Term("Lead(originatingleadid)")
+  @Crud("Createable,Readable")
+  --> lead originatingleadid optional
+  @Term("Business Unit(owningbusinessunit)")
+  @Crud("Readable")
+  --> businessunit owningbusinessunit optional
+  @Term("Team(owningteam)")
+  @Crud("Readable")
+  --> team owningteam optional
+  @Term("User(owninguser)")
+  @Crud("Readable")
+  --> systemuser owninguser optional
+  @Term("Facility/Equipment(preferredequipmentid)")
+  @Crud("Createable,Readable,Updateable")
+  --> equipment preferredequipmentid optional
+  @Term("Service(preferredserviceid)")
+  @Crud("Createable,Readable,Updateable")
+  --> service preferredserviceid optional
+  @Term("User(preferredsystemuserid)")
+  @Crud("Createable,Readable,Updateable")
+  --> systemuser preferredsystemuserid optional
+  @Term("SLA(slaid)")
+  @Crud("Createable,Readable,Updateable")
+  --> sla slaid optional
+  @Term("SLA(slainvokedid)")
+  @Crud("Readable")
+  --> sla slainvokedid optional
+  @Term("Currency(transactioncurrencyid)")
+  @Crud("Createable,Readable,Updateable")
+  --> transactioncurrency transactioncurrencyid optional
+  @Term("Account(parentcustomerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> account parentcustomerid_account optional
+  @Term("Opportunity Relationship(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> customeropportunityrole[] contact_customer_opportunity_roles optional
+  @Term("Opportunity(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> opportunity[] opportunity_customer_contacts optional
+  @Term("Order(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> salesorder[] order_customer_contacts optional
+  @Term("Quote(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> quote[] quote_customer_contacts optional
+  @Term("Opportunity(parentcontactid)")
+  @Crud("Createable,Readable,Updateable")
+  --> opportunity[] opportunity_parent_contact optional
+  @Term("Account(primarycontactid)")
+  @Crud("Createable,Readable,Updateable")
+  --> account[] account_primary_contact optional
+  @Term("Lead(customerid)")
+  @Crud("Createable,Readable,Updateable")
+  --> lead[] lead_customer_contacts optional
+  @Term("Lead(parentcontactid)")
+  @Crud("Createable,Readable,Updateable")
+  --> lead[] lead_parent_contact optional
+}

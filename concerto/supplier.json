@@ -1,0 +1,74 @@
+{
+  "$class": "concerto.metamodel@1.0.0.ConceptDeclaration",
+  "name": "Supplier",
+  "isAbstract": false,
+  "properties": [
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "supplier_name",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Supplier Name" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "supplier_number",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Supplier Number" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "supplierId",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Coupa Internal ID" }]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Readable" }]
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Term",
+      "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Supplier" }]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Crud",
+      "arguments": [{ "$class": "concerto.metamodel@1.0.0.DecoratorString", "value": "Createable,Readable,Updateable" }]
+    }
+  ],
+  "identified": { "$class": "concerto.metamodel@1.0.0.IdentifiedBy", "name": "supplierId" }
+}

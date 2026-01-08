@@ -1,0 +1,78 @@
+namespace test@1.0.0
+
+@Term("Contract")
+@Crud("Createable,Readable,Updateable")
+concept Contract identified by contractId {
+  @Term("Coupa unique identifier")
+  @Crud("Readable")
+  o String contractId
+  @Term("Contract Number")
+  @Crud("Createable,Readable,Updateable")
+  o Integer number
+  @Term("Contract Name")
+  @Crud("Createable,Readable,Updateable")
+  o String name
+  @Term("Contract Status")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean status
+  @Term("Contract Description")
+  @Crud("Createable,Readable,Updateable")
+  o String description
+  @Term("Supplier")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier
+  @Term("supplier__Supplier")
+  @Crud("Createable,Readable,Updateable")
+  --> Supplier supplier__Supplier optional
+  @Term("ContractCustomField")
+  @Crud("Createable,Readable,Updateable")
+  o String ContractCustomField optional
+  @Term("ContractCustomField__ContractCustomField")
+  @Crud("Createable,Readable,Updateable")
+  --> ContractCustomField ContractCustomField__ContractCustomField optional
+  @Term("RequisitionLine")
+  @Crud("Createable,Readable,Updateable")
+  o RequisitionLine[] RequisitionLine optional
+}
+
+@Term("Supplier")
+@Crud("Createable,Readable,Updateable")
+concept Supplier identified by supplierId {
+  @Term("Supplier Name")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier_name optional
+  @Term("Supplier Number")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier_number optional
+  @Term("Coupa Internal ID")
+  @Crud("Readable")
+  o String supplierId
+}
+
+@Term("RequisitionLine")
+@Crud("Createable,Readable,Updateable")
+concept RequisitionLine identified by requisitionLineId {
+  @Term("Requisition Line Name")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_line_name optional
+  @Term("Requisition Line Number")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_line_number optional
+  @Term("Coupa Internal ID")
+  @Crud("Readable")
+  o String requisitionLineId
+}
+
+@Term("ContractCustomField")
+@Crud("Createable,Readable,Updateable")
+concept ContractCustomField identified by contractCustomFieldId {
+  @Term("maestro_workflow")
+  @Crud("Createable,Readable,Updateable")
+  o String maestro_workflow optional
+  @Term("docusign_envelope_id")
+  @Crud("Createable,Readable,Updateable")
+  o String docusign_envelope_id optional
+  @Term("Coupa unique identifier")
+  @Crud("Readable")
+  o String contractCustomFieldId
+}
