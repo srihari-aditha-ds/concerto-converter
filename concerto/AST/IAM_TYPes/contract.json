@@ -1,0 +1,726 @@
+{
+  "$class": "concerto.metamodel@1.0.0.ConceptDeclaration",
+  "name": "Contract",
+  "isAbstract": false,
+  "properties": [
+    {
+      "$class": "concerto.metamodel@1.0.0.IntegerProperty",
+      "name": "contract_owner__id",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "contract-owner.id : Coupa unique identifier"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "validator": null
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.IntegerProperty",
+      "name": "contract_type__id",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "contract-type.id : Coupa unique identifier"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "validator": null
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "custom_fields__maestro_workflow",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "custom-fields.maestro-workflow : maestro-workflow"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "custom_fields__docusign_envelope_id",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "custom-fields.docusign-envelope-id : docusign-envelope-id"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.IntegerProperty",
+      "name": "department__id",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "department.id : Coupa unique identifier"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "validator": null
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "description",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "description : Descriptive notes about the contract"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "end_date",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "end-date : Expire Date"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "contractId",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "contractId : Coupa unique identifier"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Readable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.BooleanProperty",
+      "name": "is_default",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "is-default : Default Account for Supplier Invoice"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "name",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "name : Contract Name"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "number",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "number : Contract Number"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "start_date",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "start-date : Start Date"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "status",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "status : Status of the Contract"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.IntegerProperty",
+      "name": "supplier__supplierId",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "supplier.supplierId : Coupa Internal ID"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "validator": null
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "type",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "type : Hierarchy type"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.IntegerProperty",
+      "name": "whose_paper",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "whose-paper : Whose Paper"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "validator": null
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "custom_fields",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Contract Custom Fields"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.RelationshipProperty",
+      "name": "custom_fields__ContractCustomField",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "custom_fields(ContractCustomField)"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "type": {
+        "$class": "concerto.metamodel@1.0.0.TypeIdentifier",
+        "name": "ContractCustomField"
+      }
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "master_contract",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Master Contract"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.RelationshipProperty",
+      "name": "master_contract__Contract",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "master_contract(Contract)"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "type": {
+        "$class": "concerto.metamodel@1.0.0.TypeIdentifier",
+        "name": "Contract"
+      }
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "parent",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Parent"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.RelationshipProperty",
+      "name": "parent__Contract",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "parent(Contract)"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "type": {
+        "$class": "concerto.metamodel@1.0.0.TypeIdentifier",
+        "name": "Contract"
+      }
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.StringProperty",
+      "name": "supplier",
+      "isOptional": false,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Supplier"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.RelationshipProperty",
+      "name": "supplier__Supplier",
+      "isOptional": true,
+      "isArray": false,
+      "decorators": [
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Term",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "supplier(Supplier)"
+            }
+          ]
+        },
+        {
+          "$class": "concerto.metamodel@1.0.0.Decorator",
+          "name": "Crud",
+          "arguments": [
+            {
+              "$class": "concerto.metamodel@1.0.0.DecoratorString",
+              "value": "Createable,Readable,Updateable"
+            }
+          ]
+        }
+      ],
+      "type": {
+        "$class": "concerto.metamodel@1.0.0.TypeIdentifier",
+        "name": "Supplier"
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Term",
+      "arguments": [
+        {
+          "$class": "concerto.metamodel@1.0.0.DecoratorString",
+          "value": "Contract"
+        }
+      ]
+    },
+    {
+      "$class": "concerto.metamodel@1.0.0.Decorator",
+      "name": "Crud",
+      "arguments": [
+        {
+          "$class": "concerto.metamodel@1.0.0.DecoratorString",
+          "value": "Createable,Readable,Updateable"
+        }
+      ]
+    }
+  ],
+  "identified": {
+    "$class": "concerto.metamodel@1.0.0.IdentifiedBy",
+    "name": "contractId"
+  }
+}

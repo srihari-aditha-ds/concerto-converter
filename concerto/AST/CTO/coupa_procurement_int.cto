@@ -32,7 +32,7 @@ concept Contract identified by contractId {
   --> ContractCustomField ContractCustomField__ContractCustomField optional
   @Term("RequisitionLine")
   @Crud("Createable,Readable,Updateable")
-  o RequisitionLine[] RequisitionLine optional
+  --> RequisitionLine[] RequisitionLine optional
 }
 
 @Term("Supplier")

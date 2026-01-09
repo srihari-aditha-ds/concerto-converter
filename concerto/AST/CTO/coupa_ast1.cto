@@ -1,0 +1,407 @@
+// https://internal-services.dev.docusign.net/admi-devtools/v1/model-tools
+
+namespace test@1.0.0
+
+@Term("Contract")
+@Crud("Createable,Readable,Updateable")
+concept Contract identified by contractId {
+  @Term("contract-owner.id : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o Integer contract_owner__id optional
+  @Term("contract-type.id : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o Integer contract_type__id optional
+  @Term("custom-fields.maestro-workflow : maestro-workflow")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields__maestro_workflow optional
+  @Term("custom-fields.docusign-envelope-id : docusign-envelope-id")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields__docusign_envelope_id optional
+  @Term("department.id : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o Integer department__id optional
+  @Term("description : Descriptive notes about the contract")
+  @Crud("Createable,Readable,Updateable")
+  o String description optional
+  @Term("end-date : Expire Date")
+  @Crud("Createable,Readable,Updateable")
+  o String end_date optional
+  @Term("contractId : Coupa unique identifier")
+  @Crud("Readable")
+  o String contractId
+  @Term("is-default : Default Account for Supplier Invoice")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean is_default optional
+  @Term("name : Contract Name")
+  @Crud("Createable,Readable,Updateable")
+  o String name
+  @Term("number : Contract Number")
+  @Crud("Createable,Readable,Updateable")
+  o String number
+  @Term("start-date : Start Date")
+  @Crud("Createable,Readable,Updateable")
+  o String start_date optional
+  @Term("status : Status of the Contract")
+  @Crud("Createable,Readable,Updateable")
+  o String status
+  @Term("supplier.supplierId : Coupa Internal ID")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier__supplierId optional
+  @Term("type : Hierarchy type")
+  @Crud("Createable,Readable,Updateable")
+  o String type optional
+  @Term("whose-paper : Whose Paper")
+  @Crud("Createable,Readable,Updateable")
+  o Integer whose_paper optional
+  @Term("Contract Custom Fields")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields optional
+  @Term("custom_fields(ContractCustomField)")
+  @Crud("Createable,Readable,Updateable")
+  --> ContractCustomField custom_fields__ContractCustomField optional
+  @Term("Master Contract")
+  @Crud("Createable,Readable,Updateable")
+  o String master_contract optional
+  @Term("master_contract(Contract)")
+  @Crud("Createable,Readable,Updateable")
+  --> Contract master_contract__Contract optional
+  @Term("Parent")
+  @Crud("Createable,Readable,Updateable")
+  o String parent optional
+  @Term("parent(Contract)")
+  @Crud("Createable,Readable,Updateable")
+  --> Contract parent__Contract optional
+  @Term("Supplier")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier
+  @Term("supplier(Supplier)")
+  @Crud("Createable,Readable,Updateable")
+  --> Supplier supplier__Supplier optional
+}
+
+@Term("OrderHeader")
+@Crud("Createable,Readable,Updateable")
+concept OrderHeader {
+  @Term("orderHeaderId : Coupa's internal ID")
+  @Crud("Readable")
+  o Integer orderHeaderId
+}
+
+@Term("OrderLine")
+@Crud("Createable,Readable,Updateable")
+concept OrderLine {
+  @Term("orderLineId : Coupa unique identifier")
+  @Crud("Readable")
+  o Integer orderLineId
+}
+
+@Term("RequisitionHeader")
+@Crud("Createable,Readable,Updateable")
+concept RequisitionHeader identified by requisitionHeaderId {
+  @Term("currency : Currency Code")
+  @Crud("Createable,Readable,Updateable")
+  o String currency optional
+  @Term("current-approval.approvable-id : The document ID that was approved")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__approvable_id optional
+  @Term("current-approval.approvable-type : The document type that was approved (requisition, purchase order, etc)")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__approvable_type optional
+  @Term("current-approval.approval-date : The date the approval occurred")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__approval_date optional
+  @Term("current-approval.approver-id : The user ID that made the approval")
+  @Crud("Createable,Readable,Updateable")
+  o Integer current_approval__approver_id optional
+  @Term("current-approval.approver-type : The role of the approver")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__approver_type optional
+  @Term("current-approval.id : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__id optional
+  @Term("current-approval.status : The status of the approval (approved, escalated, rejected, etc)")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval__status optional
+  @Term("requisitionHeaderId : Coupa unique identifier")
+  @Crud("Readable")
+  o String requisitionHeaderId
+  @Term("line-count : Requisition Header Line Count")
+  @Crud("Createable,Readable,Updateable")
+  o Integer line_count optional
+  @Term("req-title : Optional title of the Requisition")
+  @Crud("Createable,Readable,Updateable")
+  o String req_title optional
+  @Term("requisition-lines.commodity.name : name")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__commodity__name
+  @Term("requisition-lines.contract.amended-contract-type : Amended Contract Type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__amended_contract_type optional
+  @Term("requisition-lines.contract.clma-id : Identifier for the CLMA contract details")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__contract__clma_id optional
+  @Term("requisition-lines.contract.created-at : Automatically created by Coupa in the format YYYY-MM-DDTHH:MM:SS+HH:MMZ")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__created_at optional
+  @Term("requisition-lines.contract.description : Descriptive notes about the contract")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__description optional
+  @Term("requisition-lines.contract.end-date : Expire Date")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__end_date optional
+  @Term("requisition-lines.contract.contractId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__contractId optional
+  @Term("requisition-lines.contract.is-default : Default Account for Supplier Invoice")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean requisition_lines__contract__is_default optional
+  @Term("requisition-lines.contract.maximum-value : Maximum Commit Amount")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__contract__maximum_value optional
+  @Term("requisition-lines.contract.minimum-value : Minimum Commit Amount")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__contract__minimum_value optional
+  @Term("requisition-lines.contract.source : The URL to the source of contract creation")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__source optional
+  @Term("requisition-lines.contract.source-id : The source id of contract creation")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__source_id optional
+  @Term("requisition-lines.contract.source-type : The source type of contract creation")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__source_type optional
+  @Term("requisition-lines.contract.start-date : Start Date")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__start_date optional
+  @Term("requisition-lines.contract.status : Status of the Contract")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__status
+  @Term("requisition-lines.contract.term-type : Term type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__term_type optional
+  @Term("requisition-lines.contract.type : Hierarchy type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__contract__type optional
+  @Term("requisition-lines.contract.use-online-signing : Needs E-signatures")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean requisition_lines__contract__use_online_signing optional
+  @Term("requisition-lines.contract.use-order-windows : Use Order Windows")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean requisition_lines__contract__use_order_windows optional
+  @Term("requisition-lines.contract.used-for-buying : Used for Buying")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean requisition_lines__contract__used_for_buying optional
+  @Term("requisition-lines.contract.version : version")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__contract__version optional
+  @Term("requisition-lines.contract.whose-paper : Whose Paper")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__contract__whose_paper optional
+  @Term("requisition-lines.created-at : Automatically created by Coupa in the format YYYY-MM-DDTHH:MM:SS+HH:MMZ")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__created_at optional
+  @Term("requisition-lines.description : description")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__description
+  @Term("requisition-lines.requisitionLineId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__requisitionLineId optional
+  @Term("requisition-lines.line-num : line_num")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__line_num optional
+  @Term("requisition-lines.line-type : line type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__line_type optional
+  @Term("requisition-lines.minimum-order-quantity : Minimum order quantity")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__minimum_order_quantity optional
+  @Term("requisition-lines.order-increment : Order increment")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__order_increment optional
+  @Term("requisition-lines.order-line-id : order_line_id")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__order_line_id optional
+  @Term("requisition-lines.quantity : quantity")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__quantity optional
+  @Term("requisition-lines.source-type : source type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__source_type optional
+  @Term("requisition-lines.supplier.account-number : Account number")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__account_number optional
+  @Term("requisition-lines.supplier.business-entity-id : Business Entity")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__supplier__business_entity_id optional
+  @Term("requisition-lines.supplier.buyer-hold : Hold all POs for buyer review")
+  @Crud("Createable,Readable,Updateable")
+  o Boolean requisition_lines__supplier__buyer_hold optional
+  @Term("requisition-lines.supplier.confirm-by-hrs : Confirm By (In Hours)")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__supplier__confirm_by_hrs optional
+  @Term("requisition-lines.supplier.coupa-connect-secret : coupa_connect_secret")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__coupa_connect_secret optional
+  @Term("requisition-lines.supplier.created-at : Automatically created by Coupa in the format YYYY-MM-DDTHH:MM:SS+HH:MMZ")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__created_at optional
+  @Term("requisition-lines.supplier.supplierId : Coupa Internal ID")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__supplierId optional
+  @Term("requisition-lines.supplier.name : Supplier name")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__name
+  @Term("requisition-lines.supplier.number : Supplier number")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__number optional
+  @Term("requisition-lines.supplier.po-email : Email where POs are sent if PO transmission is email")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__po_email optional
+  @Term("requisition-lines.supplier.status : Supplier status")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__status optional
+  @Term("requisition-lines.supplier.type : Type")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__supplier__type optional
+  @Term("requisition-lines.supplier-site-id : Supplier site")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__supplier_site_id optional
+  @Term("requisition-lines.total : total")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__total optional
+  @Term("requisition-lines.transmission-emails : Transmission emails")
+  @Crud("Createable,Readable,Updateable")
+  o String requisition_lines__transmission_emails optional
+  @Term("requisition-lines.unit-price : line item price")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__unit_price optional
+  @Term("requisition-lines.unit-price-in-usd : Unit price in usd")
+  @Crud("Createable,Readable,Updateable")
+  o Integer requisition_lines__unit_price_in_usd optional
+  @Term("status : Transaction status")
+  @Crud("Createable,Readable,Updateable")
+  o String status optional
+  @Term("total : Total in own currency")
+  @Crud("Createable,Readable,Updateable")
+  o Integer total optional
+  @Term("total-with-estimated-tax : total (Inc. Estimated tax)")
+  @Crud("Createable,Readable,Updateable")
+  o Integer total_with_estimated_tax optional
+  @Term("updated-at : Automatically created by Coupa in the format YYYY-MM-DDTHH:MM:SS+HH:MMZ")
+  @Crud("Createable,Readable,Updateable")
+  o String updated_at optional
+  @Term("custom-fields.docusignmaestroinitiated : docusignmaestroinitiated")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields__docusignmaestroinitiated optional
+  @Term("custom-fields.maestro_workflow : maestro_workflow")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields__maestro_workflow optional
+  @Term("custom-fields.docusign_envelope_id : docusign_envelope_id")
+  @Crud("Createable,Readable,Updateable")
+  o String custom_fields__docusign_envelope_id optional
+  @Term("Current Approval")
+  @Crud("Createable,Readable,Updateable")
+  o String current_approval optional
+  @Term("current_approval(Approval)")
+  @Crud("Createable,Readable,Updateable")
+  --> Approval current_approval__Approval optional
+  @Term("Requisition Lines")
+  @Crud("Createable,Readable,Updateable")
+  o String[] requisition_lines
+  @Term("requisition_lines(RequisitionLine)")
+  @Crud("Readable")
+  --> RequisitionLine[] requisition_lines__RequisitionLine optional
+}
+
+@Term("RequisitionApproval")
+@Crud("Createable,Readable,Updateable")
+concept RequisitionApproval {
+  @Term("requisitionApprovalId : Coupa unique identifier")
+  @Crud("Readable")
+  o String requisitionApprovalId
+}
+
+@Term("RequisitionLine")
+@Crud("Createable,Readable,Updateable")
+concept RequisitionLine identified by requisitionLineId {
+  @Term("contract.contractId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String contract__contractId optional
+  @Term("requisitionLineId : Coupa unique identifier")
+  @Crud("Readable")
+  o String requisitionLineId
+  @Term("requisitionHeaderId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String requisitionHeaderId optional
+}
+
+@Term("Supplier")
+@Crud("Createable,Readable,Updateable")
+concept Supplier identified by supplierId {
+  @Term("supplierId : Coupa Internal ID")
+  @Crud("Readable")
+  o String supplierId
+}
+
+@Term("RequisitionHeadersByStatus")
+@Crud("Createable,Readable,Updateable")
+concept RequisitionHeadersByStatus {
+  @Term("requisitionHeaderId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String requisitionHeaderId optional
+  @Term("status : Transaction status")
+  @Crud("Readable")
+  o String status
+}
+
+@Term("SupplierItem")
+@Crud("Createable,Readable,Updateable")
+concept SupplierItem identified by supplierItemId {
+  @Term("contract.contractId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String contract__contractId optional
+  @Term("currency.code : code")
+  @Crud("Createable,Readable,Updateable")
+  o String currency__code
+  @Term("supplierItemId : Coupa unique identifier")
+  @Crud("Readable")
+  o String supplierItemId
+  @Term("item.commodity.id : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o Integer item__commodity__id optional
+  @Term("item.description : Item desciption")
+  @Crud("Createable,Readable,Updateable")
+  o String item__description
+  @Term("item.itemId : Coupa unique identifier")
+  @Crud("Createable,Readable,Updateable")
+  o String item__itemId optional
+  @Term("item.manufacturer-name : Manufacturer name")
+  @Crud("Createable,Readable,Updateable")
+  o String item__manufacturer_name
+  @Term("item.name : Item name")
+  @Crud("Createable,Readable,Updateable")
+  o String item__name
+  @Term("price : price")
+  @Crud("Createable,Readable,Updateable")
+  o String price optional
+  @Term("supplier.supplierId : Coupa Internal ID")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier__supplierId optional
+  @Term("supplier-part-num : supplier-part-num")
+  @Crud("Createable,Readable,Updateable")
+  o String supplier_part_num
+}
+
+@Term("ContractCustomField")
+@Crud("Createable,Readable,Updateable")
+concept ContractCustomField identified by contractId {
+  @Term("maestro-workflow : maestro-workflow")
+  @Crud("Createable,Readable,Updateable")
+  o String maestro_workflow optional
+  @Term("docusign-envelope-id : docusign-envelope-id")
+  @Crud("Createable,Readable,Updateable")
+  o String docusign_envelope_id optional
+  @Term("contractId : Coupa unique identifier")
+  @Crud("Readable")
+  o String contractId
+}
